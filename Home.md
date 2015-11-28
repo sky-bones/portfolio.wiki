@@ -1,1 +1,1 @@
-Welcome to the portfolio wiki!
+Information on updating enichols.ca 
